@@ -49,4 +49,4 @@ The 3 drug × 3 protein encodings give 9 feature sets, each evaluated with both 
 - The split is random by pair, so the same drug or protein can appear in both training and test data. Scores likely overstate performance on unseen drugs or targets.
 - Composition features ignore most of the protein sequence order.
 - Hyperparameters were not tuned.
-- System RAM required around 126 GB
+- System RAM required more than 126 GB.
